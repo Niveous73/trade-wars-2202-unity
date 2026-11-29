@@ -1,0 +1,8 @@
+---
+description: Unity 6 rules for Trade Wars 2202
+alwaysApply: true
+---
+
+Follow the project rules in AGENTS.md at the repository root.
+
+This is a Unity 6 (C#) project. Do not hand-edit `.meta`, `.unity`, or `.prefab` YAML. Do not compile the project with `dotnet build`. Gameplay changes need an EditMode test under `Assets/Tests/EditMode`, run by `.github/workflows/editmode-tests.yml`.
