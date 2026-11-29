@@ -1,0 +1,24 @@
+{
+    "name": "TradeWars2202.Core.Tests.EditMode",
+    "rootNamespace": "TradeWars2202.Core.Tests.EditMode",
+    "references": [
+        "TradeWars2202.Core",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
